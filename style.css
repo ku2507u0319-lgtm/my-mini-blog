@@ -1,0 +1,29 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fafafa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #0077ff;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+#blog-posts {
+  padding: 1rem;
+}
+
+#new-post {
+  padding: 1rem;
+  border-top: 1px solid #ccc;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  margin-bottom: 1rem;
+}
